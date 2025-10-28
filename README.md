@@ -4,6 +4,7 @@ Automate your search for investment gems using multi-agent AI with CrewAI.
 
 This project builds a collaborative team of AI agents that analyze stocks, gather insights, and generate reports automatically — all powered by CrewAI
 .
+<img width="1536" height="1024" alt="Çok Ajanlı AI Sistemi Taslağı" src="https://github.com/user-attachments/assets/568fcb3a-9f98-48c3-8425-fef91489790b" />
 
 ## 🚀 Features
 
